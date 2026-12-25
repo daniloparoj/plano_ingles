@@ -1,0 +1,5 @@
+{
+  "name": "roteiro-ingles",
+  "private": true,
+  "engines": { "node": ">=18" }
+}
